@@ -1,0 +1,12 @@
+[project]
+name = "generative-drawing-bot"
+version = "0.1.0"
+description = "Sanitized reconstruction of a generative drawing bot and export pipeline."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
